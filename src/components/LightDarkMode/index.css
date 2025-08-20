@@ -1,0 +1,44 @@
+/* Write your CSS here */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding:10px;
+}
+.light-mode {
+  background-color: #ffffff;
+}
+.dark-mode {
+  background-color: #000000;
+}
+.card {
+  border: 1px solid #000000;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 10px;
+  margin: auto;
+}
+.button {
+  color: #000000;
+  background-color: #ffffff;
+  border-radius: 8px;
+  padding: 10px;
+  border: 1px solid #000000;
+  font-family: "Roboto";
+}
+.light{
+  color: #ffffff;
+}
+.dark-mode {
+  color: #000000;
+}
+
+.app-heading {
+  font-family: "Roboto";
+  text-align: center;
+}
